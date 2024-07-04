@@ -4,6 +4,10 @@ Bem-vindo à Wiki do Ultimate Minecraft BOT!
 
 Ultimate Minecraft BOT é uma solução abrangente e poderosa para gerenciar seu servidor de Minecraft, proporcionando uma série de funcionalidades que facilitam a administração e melhoram a experiência dos jogadores. Este bot foi desenvolvido com o objetivo de tornar a gestão de servidores mais eficiente e automatizada, permitindo que você se concentre no que realmente importa: divertir-se e criar um ambiente incrível para sua comunidade.
 
+<p align="center">
+  <img src="https://i.imgur.com/0L0Zy2f.png" alt="krypex" width="500">
+</p>
+
 ## Funcionalidades Principais
 
 - **Gerenciamento de Jogadores**: Administre facilmente os jogadores, com comandos para banir, kickar, mutar e advertir.
